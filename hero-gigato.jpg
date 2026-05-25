@@ -1,0 +1,11 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	url = https://t:eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3ODIyNzU3MzYsImlhdCI6MTc3OTY4MzczNiwiaXNzIjoibG92YWJsZSIsInJlcG8iOiJ3b3Jrc3BhY2VfY1ZVVmd3VThnYkxyWUtXbDl0MmQiLCJzY29wZXMiOlsiZ2l0OnJlYWQiXSwic3ViIjoibG92YWJsZS1hcGkifQ.6M2zWg_AHbwcM9beQgY2eMiYMpLmxUs_Nqo88hu44ag6HmVjh-J6My8DJl-SlSltG2TCeLT-OipfsdAWNENmyA@git.private.lovable-gcp.code.storage/workspace_cVUVgwU8gbLrYKWl9t2d.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "master"]
+	remote = origin
+	merge = refs/heads/master
